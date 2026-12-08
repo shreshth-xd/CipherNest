@@ -1,6 +1,6 @@
-##Fuhgedd about it - A security aware credential workspace
+<h1>CipherNest - A security aware credential workspace</h1>
 
-#Implication:
+<h2>Implication:</h2>
 The name implies that just give in your credentials to us as we attempt to provide a one stop solution for the security of your credentials. This Web-app provides currently provides a number of symmetric encryption algorithms so that you can choose for your credentials as per your convenience and priorities.
 
 #Things to be rolled on in the next version of it:
@@ -23,7 +23,7 @@ The name implies that just give in your credentials to us as we attempt to provi
 </ol>
 
 <br>
-##A short and crisp walkthrough of my V1:
+<h2>A short and crisp walkthrough of my V1:</h2>
 
 <h3>Homepage:</h3>
 <p>To onboard users to my web-app</p>
